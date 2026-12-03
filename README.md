@@ -1,3 +1,3 @@
-# Ship Happens
+# Knot Yer Cargo!
 
-Get the newest from [Releases](../../releases/latest).
+(Formerly Ship Happens.) Get the newest from [Releases](../../releases/latest).
